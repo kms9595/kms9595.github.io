@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="김문승 웹 개발자 경력기술서 — Java, Spring, MyBatis 기반 대학·공공 시스템 개발·운영 경험" name="description"/>
+<title>
+   김문승 | 웹 개발자
+  </title>
+<style>
+   *{box-sizing:border-box}body{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;background:#fff;color:#333;font-size:15px;line-height:1.6;margin:0}.container{max-width:1140px;width:calc(100% - 80px);margin:70px auto 80px}header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:30px}h1{font-size:38px;font-weight:400;line-height:1.15;margin:0 0 9px}h2{font-size:21px;font-weight:400;margin:0}.contact{text-align:right}.contact p{margin:6px 0}.contact a{color:#333;text-decoration:none;font-weight:600}.contact-icons{display:flex;justify-content:flex-end;gap:12px;margin-bottom:18px}.contact-icons a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#333;color:white;font-size:20px}.contact-icons svg{width:23px;height:23px;fill:currentColor}h3{font-size:28px;text-align:center;font-weight:400;margin:32px 0 38px;padding-bottom:10px;border-bottom:2px dashed #ccc}h4{font-size:22px;line-height:1.4;font-weight:400;margin:0 0 8px}p{margin:0 0 13px}.row{display:grid;grid-template-columns:25% 75%;margin-bottom:38px}.left{padding-right:35px}.left p{font-size:13px;color:#666}.right{padding-left:4px}.caption{text-align:center;font-size:14px;font-style:italic;margin:0 0 22px;color:#555}ul{margin:0 0 14px;padding-left:24px}li{margin-bottom:6px}mark{background:#333;color:white;padding:0 3px}.about .left{display:flex;justify-content:center}.portrait{width:190px;height:190px;background:#eee;border-radius:50%;display:grid;place-items:center;color:#555;font-size:48px;letter-spacing:4px}.about p{line-height:1.65}.footer{font-size:12px;text-align:center;border-top:1px solid #ddd;padding-top:20px;color:#666}.print{position:fixed;right:20px;bottom:20px;padding:10px 16px;color:#555;border:1px solid #ccc;background:#fff;border-radius:4px;font-family:inherit;cursor:pointer}.page{display:contents}@media(max-width:700px){.container{width:calc(100% - 36px);margin-top:34px}header{gap:25px}h1{font-size:31px}h2{font-size:16px}.contact{font-size:11px}.contact-icons a{height:34px;width:34px}.contact-icons{gap:7px;margin-bottom:12px}.row{grid-template-columns:1fr;gap:15px;margin-bottom:30px}.left{padding-right:0}.left p{margin:0}.about .left{display:none}.caption{text-align:left;margin-bottom:14px}h3{font-size:25px;margin-top:35px;margin-bottom:26px}h4{font-size:20px}.right{padding:0}}@page{size:A4;margin:17mm 16mm}@media print{body{font-size:10px}.container{width:100%;margin:0}.page{display:block;break-after:page}.page:last-child{break-after:auto}.print{display:none}header{margin-bottom:20px}h1{font-size:25px}h2{font-size:14px}.contact{font-size:9px}.contact-icons a{width:26px;height:26px}.contact-icons svg{width:15px;height:15px}.contact-icons{margin-bottom:8px}h3{font-size:17px;margin:20px 0 23px;padding-bottom:8px;border-bottom:1px dashed #ccc}h4{font-size:13px}.row{grid-template-columns:25% 75%;margin-bottom:22px;break-inside:avoid}.left{padding-right:18px}.left p,.caption{font-size:9px}.caption{margin-bottom:12px}.portrait{width:105px;height:105px;font-size:30px}.footer{font-size:8px}}
+
+/* 소폭 조정: 원본의 모양을 유지하면서 긴 경력 서술의 줄바꿈을 안정화합니다. */
+.right li{overflow-wrap:break-word}.left h4{word-break:keep-all}
+@media print{.row{break-inside:avoid-page}.page{page-break-after:always}.page:nth-last-child(2){break-after:auto;page-break-after:auto}.right ul{margin-bottom:8px}.right li{margin-bottom:4px}}
+  
+/* 최종 문구 반영: 기존 레이아웃은 유지하고 인쇄 시 문단 밀림을 줄임 */
+@media print {.row{margin-bottom:16px}.right li{margin-bottom:3px}.right ul{margin-bottom:7px}h3{margin:16px 0 18px}}
+
+/* 인쇄 최적화: 2열 웹 템플릿은 유지하고 강제 페이지 분할만 해제 */
+@media print {
+ .page{display:contents !important;break-after:auto !important;page-break-after:auto !important;}
+ body{font-size:12px;line-height:1.5;}
+ h3{break-after:avoid-page;page-break-after:avoid;margin:17px 0 20px;font-size:18px;}
+ h4{font-size:15px;}
+ .row{break-inside:avoid-page;page-break-inside:avoid;margin-bottom:17px;}
+ .about p{margin-bottom:9px;}
+ .right li{margin-bottom:3px;}
+ .right ul{margin-bottom:8px;}
+ .skills .row{margin-bottom:11px;}
+ .footer{break-inside:avoid-page;}
+}
+
+/* 프로필 사진 표시 */
+.portrait{overflow:hidden}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;border-radius:50%}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<div>
+<h1>
+       김문승
+      </h1>
+<h2>
+       웹 개발자
+      </h2>
+</div>
+<div class="contact">
+<div class="contact-icons">
+<a aria-label="이메일" href="mailto:moonwin8826@naver.com">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z">
+</path>
+</svg>
+</a>
+<a aria-label="전화" href="tel:01086518826">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.3 1l-2.2 2.2z">
+</path>
+</svg>
+</a>
+</div>
+<p>
+       Email:
+       <a href="mailto:moonwin8826@naver.com">
+        moonwin8826@naver.com
+       </a>
+</p>
+<p>
+       Phone:
+       <a href="tel:01086518826">
+        010-8651-8826
+       </a>
+</p>
+</div>
+</header>
+<section>
+<h3>
+      About Me
+     </h3>
+<div class="row about">
+<div class="left">
+<div class="portrait"><img src="data:image/jpeg;base64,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" alt="김문승 프로필 사진" /></div>
+</div>
+<div class="right">
+<p>
+        고객의 요구사항을 분석하고 업무에 필요한 기능을 설계·구현하는 웹 개발자입니다.
+       </p>
+<p>
+        Java·Spring·MyBatis 기반으로 4년 10개월간 대학 및 공공기관 웹 시스템을 개발·운영했습니다. 신규 시스템 구축부터 PFO·LAMP 등 자사 솔루션의 신규 기능 개발과 업무 로직 고도화까지 수행했으며, DB 설계, Java 비즈니스 로직 구현, 웹 화면 개발 등 전반적인 웹 개발 경험을 보유하고 있습니다.
+       </p>
+<p>
+        기능 개발 시 고객의 요구사항과 업무 프로세스를 분석하고, 사내 기획자 및 고객사 담당자와 협의하여 적절한 구현 방안을 도출합니다. 기능 구현에 그치지 않고 변경에 따른 영향과 코드의 일관성, 유지보수성을 함께 고려합니다.
+       </p>
+<p>
+        또한 SQL 튜닝을 통한 처리 속도 개선과 WAS 로그, Java 코드, SQL 분석을 통한 장애 해결 경험을 보유하고 있습니다. 신규 기능 개발부터 성능 개선과 운영까지 폭넓은 경험을 바탕으로 완성도 높은 시스템을 개발하는 데 집중합니다.
+       </p>
+</div>
+</div>
+</section>
+<section>
+<h3>
+      Experience
+     </h3>
+<article class="row">
+<div class="left">
+<h4>
+        ㈜싸이웍스
+       </h4>
+<p>
+        시스템개발부 · PRO
+        <br/>
+        2021.11 - 2026.08.14
+       </p>
+</div>
+<div class="right">
+<p class="caption">
+        대학·공공기관 대상 자사 솔루션 개발·고도화 및 운영
+       </p>
+<ul><li><strong>업무 기능 개발:</strong> LAMP 임상실습 신청·자동배치 조건 개선, PFO 비교과·역량진단·상담·설문조사 신규 기능 개발 및 기존 로직 고도화</li><li><strong>신규 시스템 구축:</strong> 공학교육인증원·산업계 관점 대학평가 시스템의 DB 스키마·ERD 설계 참여, Java 업무 로직·화면·SQL·통계·보고서 개발</li><li><strong>성능 개선·장애 대응:</strong> WAS 모니터링, Java·SQL·로그 분석을 통한 DB 경합·응답 지연 및 운영 오류 개선</li><li><strong>인증 연동·웹 기능 개선:</strong> 고려대 3개 서비스의 Token·OAuth SSO API 연동, KU Karchive 공개 메뉴·접근 권한 및 콘텐츠 제공 방식 개선</li><li><strong>운영·배포:</strong> 약 150개 대학에 도입된 자사 솔루션 관련 유지보수, Linux·Tomcat 배포·로그 관리·SSL 인증서 교체 및 SVN→Git 전환 참여</li><li><strong>보고서 개발:</strong> OZ Report·CLIP Report 기반 보고서 개발·개선 및 PDF·HWP·Word 출력 기능 유지보수</li></ul>
+</div>
+</article>
+</section>
+
+
+<section>
+<h3>
+      Core Competencies
+     </h3>
+<article class="row">
+<div class="left">
+<h4>
+        고객사별 업무 기능 개발 및 고도화
+       </h4>
+<p>
+        LAMP 임상실습 관리 · PFO 학생 역량 관리
+       </p>
+</div>
+<div class="right">
+<p class="caption">기존 업무 흐름과 연관 기능에 미칠 영향을 고려해 고객사별 요구사항 구현</p>
+<ul><li><strong>LAMP | 임상실습 자동배치:</strong> 대학별 운영 기준과 기존 배정 로직을 분석해 신청·배치 조건 및 처리 흐름 개선</li><li>학생의 이전 학기 또는 지정 학기 특정 부서 배치 이력이 있는 경우, 이번 자동배치에서 지정 부서에 다시 배정되지 않도록 제한 조건 추가</li><li>학생 전체를 배치 대상에서 제외하는 것이 아닌 특정 부서 배정을 제한하는 규칙으로, 기존 배정 조건 및 후속 처리에 미칠 영향을 고려해 로직 수정</li><li><strong>PFO | 학생지도 상담:</strong> 관리자가 지정한 컨설턴트 중심 구조에서 학생이 자신의 전공 소속 부서에 맞는 교수를 선택해 상담 신청하는 방식으로 변경</li><li>상담 신청 시 담당 교수에게 문자 발송, 교수별 신청 학생 조회·일정 수락 기능 개발 및 수락 후 신청 학생에게 문자·이메일 알림 연계</li><li>상담 완료 학생의 설문 응답을 집계하는 통계 기능 개발. 이외 비교과·역량진단·상담·설문조사 영역의 신규 기능 개발 및 고도화 수행</li></ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        DB 경합 및 응답 지연 개선
+       </h4>
+<p>
+        금오공대
+       </p>
+</div>
+<div class="right">
+<p class="caption">실시간 데이터 저장과 통계 갱신을 분리해 운영 병목 해소</p>
+<ul><li>만족도 설문 참여가 집중된 시간대에 학생 로그인 후 개인 비교과 참여내역 페이지 진입이 지연돼 긴급 대응</li><li>운영 모니터링에서 Active Connection·대기 요청 증가와 DB 잠금 대기를 확인하고, 설문·진단 데이터 저장 및 통계 갱신 흐름 분석</li><li>개인 데이터 저장 요청마다 학년별 평균·표준편차 계산과 개인·학년 전체 Z·Y 점수 갱신이 수행되던 구조를 파악</li><li>실시간 요청은 개인 데이터 저장·커밋 후 응답하도록 변경하고, 통계 계산과 전체 점수 갱신은 별도 배치로 분리. Java 처리 로직 수정·SQL 튜닝·인덱스 추가 병행</li><li><strong>대상 기능 처리 시간 2분 40초 → 10초 이하로 단축.</strong> 당일 오후 100명 이상이 설문에 참여한 운영 환경에서 활성 커넥션·DB 잠금 대기 및 타임아웃 감소 확인</li></ul>
+</div>
+</article>
+</section>
+
+
+<section>
+<article class="row">
+<div class="left">
+<h4>
+        평가 업무 시스템 신규 구축
+       </h4>
+<p>
+        공학교육인증원 · 산업계 관점 대학평가
+        <br/>
+        2021.12 - 2022.12 · 개발 3명(본인 포함)
+       </p>
+</div>
+<div class="right">
+<p class="caption">
+        평가 업무 데이터 설계부터 화면·통계·보고서 구현까지 참여
+       </p>
+<ul>
+<li>
+         신규 평가 데이터의 입력·조회·통계 요구사항에 맞춰 업무 화면 및 Java 비즈니스 로직 개발
+        </li>
+<li>
+         연관 기능 담당 개발자와 협의해 DB 스키마·ERD·키·제약조건 설계에 참여하고 SQL·인덱스 구성
+        </li>
+<li>
+<strong>
+          평가·통계·분석 보고서 약 40건 전담 개발.
+         </strong>
+         DB 데이터 매핑, 계산식·동적 양식 처리와 PDF·HWP·Word 출력 구현
+        </li>
+<li>
+         OZ Report 서버 바인딩 방식의 연동 문제를 FORCS 기술지원 및 관련 문서로 검토해 출력 기능 구현
+        </li>
+<li>
+         기획자·고객 QA 요청사항을 반영하고 Linux 환경의 Ant·Shell Script 기반 빌드·배포 및 로그 확인 수행
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        외부 인증 시스템 연동
+       </h4>
+<p>
+        고려대 KU Karchive · 문광 · 쿠세움
+       </p>
+</div>
+<div class="right">
+<p class="caption">
+        기존 Token 로그인과 OAuth 로그인 방식을 함께 지원하는 SSO 연동
+       </p>
+<ul>
+<li>
+         기존 포털 Token 기반 자동 로그인 흐름을 유지하면서 OAuth 기반 개별 서비스 로그인 연동
+        </li>
+<li>
+         Java HTTP 통신으로 학교 SSO 인증 API를 호출하고 반환된 사용자 ID를 내부 DB의 학번과 매칭해 로그인 세션 생성
+        </li>
+<li>
+         미등록 사용자·인증 실패·API 오류에 대한 예외 처리 및 기존 로그인 화면으로의 이동 흐름 연계
+        </li>
+<li>
+         인증 방식별 로그인·로그아웃 분기 처리와 서비스별 연동 오류 분석·수정
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        개방형 페이지 개발 및 접근 권한 개선
+       </h4>
+<p>
+        고려대학교 KU Karchive
+       </p>
+</div>
+<div class="right">
+<p class="caption">
+        개방형 페이지에서 공개 메뉴 탐색을 지원하고 상세 콘텐츠 접근 권한은 유지
+       </p>
+<ul>
+<li>
+         기존 신분별 메뉴의 노출 조건을 변경해 비로그인 사용자도 공개 메뉴를 탐색할 수 있도록 개선
+        </li>
+<li>
+         상세 콘텐츠 및 주요 기능에는 로그인 여부·사용자 신분에 따른 접근 조건과 예외 처리 적용
+        </li>
+<li>
+         대용량 영상을 WAS에서 직접 전송할 때의 서버 부하를 고려해 학교 측과 제공 방식 협의
+        </li>
+<li>
+         학교 공식 YouTube 영상을 활용하고 DB에 저장된 URL과 화면을 연계해 재생 기능 구현
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        웹 보안 취약점 분석 및 조치
+       </h4>
+</div>
+<div class="right">
+<p class="caption">
+        웹 취약점 발생 원인을 분석하고 기존 서비스에 미치는 영향을 고려한 보안 조치
+       </p>
+<ul>
+<li>
+         학교 및 보안 업체의 웹 취약점 점검 결과를 기반으로 취약점 발생 원인 및 관련 소스 분석
+        </li>
+<li>
+         Java/JSP 소스 및 서버 설정 수정을 통한 웹 보안 취약점 조치
+        </li>
+<li>
+         X-Frame-Options, CSRF, 세션 쿠키 보안 속성 등 보안 취약점 개선
+        </li>
+<li>
+         기존 서비스 구조 및 기능에 미치는 영향을 고려한 보안 조치 적용
+        </li>
+</ul>
+</div>
+</article>
+</section>
+<section class="skills">
+<h3>
+      Skill
+     </h3>
+<p class="caption">
+      실무에서 사용하거나 개발·운영 과정에서 경험한 기술입니다.
+     </p>
+<article class="row">
+<div class="left">
+<h4>
+        Backend
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         Java · JSP
+        </li>
+<li>
+         Spring · MyBatis
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        Database
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         Oracle · PostgreSQL · MySQL · MSSQL
+        </li>
+<li>
+         SQL · PL/SQL
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        Frontend
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         JavaScript · jQuery
+        </li>
+<li>
+         HTML · AJAX
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        Server &amp; Infrastructure
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         Apache Tomcat · JEUS · WebLogic
+        </li>
+<li>
+         Linux (CentOS, Red Hat)
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        Tools &amp; Version Control
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         Eclipse · Ant · Shell Script
+        </li>
+<li>
+         Git · SVN
+        </li>
+</ul>
+</div>
+</article>
+<article class="row">
+<div class="left">
+<h4>
+        Reporting
+       </h4>
+</div>
+<div class="right">
+<ul>
+<li>
+         OZ Report · CLIP Report · Crownix Report
+        </li>
+</ul>
+</div>
+</article>
+</section>
+
+<div class="footer">
+    김문승 · moonwin8826@naver.com
+   </div>
+</div>
+<button class="print" onclick="window.print()">
+   인쇄 / PDF 저장
+  </button>
+</body>
+</html>
