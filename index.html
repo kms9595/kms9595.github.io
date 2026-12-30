@@ -52,7 +52,10 @@
 .project .caption{margin-bottom:7px;text-align:left}
 .project+.project{padding-top:10px}
 }
-</style>
+.history{border-collapse:collapse;width:100%;font-size:14px;word-break:keep-all}.history th,.history td{text-align:left;padding:10px;border-bottom:1px solid #ddd}.history th{background:#f4f5f6}.history :is(td,th):last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.history td:first-child{font-weight:600;width:39%}.history tr{break-inside:avoid}@media screen and (max-width:760px){.history,.history tbody,.history tr,.history td{display:block}.history thead{display:none}.history tr{padding:12px 0;border-bottom:1px solid #ddd}.history td,.history td:first-child,.history td:last-child{padding:1px 0;width:auto;border:none;text-align:left}.history td:last-child{font-size:13px;color:#666}}@media print{.history{font-size:10px}.history td,.history th{padding:4px}} .history small{display:block;color:#37566d;font-weight:600;font-size:.96em;margin-top:3px}.projects h4{font-size:1.22em;font-weight:600;break-after:avoid}.projects p{word-break:keep-all;break-after:avoid}.history{margin-bottom:2em}.history th:first-child{width:35%}.history td:first-child{width:35%}.history td:last-child{font-variant-numeric:tabular-nums}
+@media screen and (max-width:760px){.history td:first-child{width:auto}.history small{margin-bottom:5px}}
+@media print{.projects h4{font-size:12px}.projects p{font-size:10px}.history{margin-bottom:12px}.history thead{display:table-header-group}}
+.history .ops td:last-child{white-space:normal;text-align:left;color:#333;font-size:inherit}.history .ops b{display:inline-block;margin-right:.5em}.history .ops td{background:#f6f8fa}.history .ops{break-inside:avoid}@media screen and (max-width:760px){.history .ops{padding:10px;background:#f6f8fa}.history .ops b{display:block;margin-top:6px}}.history .mob{display:none}@media screen and (max-width:760px){.history .mob{display:block}.history .both{display:none}}</style>
 </head>
 <body>
 <div class="container">
@@ -101,18 +104,10 @@
 <div class="portrait"><img src="data:image/jpeg;base64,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" alt="김문승 프로필 사진" /></div>
 </div>
 <div class="right">
-<p>
-        고객의 요구사항을 분석하고 업무에 필요한 기능을 설계·구현하는 개발자입니다.
-       </p>
-<p>
-        Java·Spring·MyBatis 기반으로 4년 10개월간 대학 및 공공기관 웹 시스템을 개발·운영했습니다. 신규 시스템 구축부터 PFO·LAMP 등 자사 솔루션의 신규 기능 개발과 업무 로직 고도화까지 수행했으며, DB 설계, Java 비즈니스 로직 구현, 웹 화면 개발 등 전반적인 웹 개발 경험을 보유하고 있습니다.
-       </p>
-<p>
-        기능 개발 시 고객의 요구사항과 업무 프로세스를 분석하고, 사내 기획자 및 고객사 담당자와 협의하여 적절한 구현 방안을 도출합니다. 기능 구현에 그치지 않고 변경에 따른 영향과 코드의 일관성, 유지보수성을 함께 고려합니다.
-       </p>
-<p>
-        또한 SQL 튜닝을 통한 처리 속도 개선과 WAS 로그, Java 코드, SQL 분석을 통한 장애 해결 경험을 보유하고 있습니다. 신규 기능 개발부터 성능 개선과 운영까지 폭넓은 경험을 바탕으로 완성도 높은 시스템을 개발하는 데 집중합니다.
-       </p>
+<p>4년 10개월간 Java·Spring·MyBatis로 대학과 공공기관의 웹 시스템을 개발·운영했습니다. 신규 시스템 구축과 자사 솔루션 고도화 과정에서 DB 설계에 참여하고, 업무 로직과 웹 화면을 구현했습니다.</p>
+<p>학교마다 다른 업무 규정을 분석해 공통 솔루션에서 재사용할 기능과 대학별로 변경할 기능을 구분해 왔습니다. 사내 기획자와 학교 담당자에게 변경 범위와 기존 기능에 미치는 영향을 설명하고 구현 방식을 협의했습니다.</p>
+<p>운영 중 응답 지연이 발생하면 WAS 로그와 Java 코드, SQL을 따라 요청이 지연되는 지점을 찾습니다. 금오공과대학교에서는 통계 집계 방식을 바꿔 <strong>조회 시간을 160초에서 5초 이하로</strong> 단축했습니다.</p>
+<p>사내 형상관리 전환 과정에서는 <strong>60개 이상 대학 시스템</strong>의 소스를 SVN에서 GitLab으로 이전하고 대학별 배포 설정을 조정하는 작업을 단독으로 맡았습니다.</p>
 </div>
 </div>
 </section>
@@ -135,12 +130,27 @@
 <p class="caption">
         대학·공공기관 대상 자사 솔루션 개발·고도화 및 운영
        </p>
-<ul><li><strong>업무 기능 개발:</strong> LAMP 임상실습 신청·자동배치 조건 개선, PFO 비교과·역량진단·상담·설문조사 신규 기능 개발 및 기존 로직 고도화</li><li><strong>신규 시스템 구축:</strong> 공학교육인증원·산업계 관점 대학평가 시스템의 DB 스키마·ERD 설계 참여, Java 업무 로직·화면·SQL·통계·보고서 개발</li><li><strong>성능 개선·장애 대응:</strong> WAS 모니터링, Java·SQL·로그 분석을 통한 DB 경합·응답 지연 및 운영 오류 개선</li><li><strong>인증 연동·웹 기능 개선:</strong> 고려대 3개 서비스의 Token·OAuth SSO API 연동, 쿠카이브(KUchive) 공개 메뉴·접근 권한 및 콘텐츠 제공 방식 개선</li><li><strong>운영·배포:</strong> 약 150개 대학에 도입된 자사 솔루션 관련 유지보수, Linux·Tomcat 배포·로그 관리·SSL 인증서 교체 및 SVN→Git 전환 참여</li><li><strong>웹 보안 조치:</strong> 학교 및 보안 업체의 웹 취약점 점검 결과에 따른 Java/JSP 소스 및 서버 설정 검토·수정</li><li><strong>보고서 개발:</strong> OZ Report·CLIP Report 기반 보고서 개발·개선 및 PDF·HWP·Word 출력 기능 유지보수</li></ul>
+<ul>
+<li><strong>업무 기능 개발:</strong> 대학별 요구사항에 따라 PFO 비교과·역량진단·상담·설문 기능 개발, LAMP 실습 신청·자동배치 로직 및 WESS 현장실습 신청·평가·이수 기능 고도화</li>
+<li><strong>신규 시스템 구축:</strong> 한국공학교육인증원 평가 시스템의 DB 스키마·ERD 설계 참여, Java 업무 로직·화면·통계 SQL 개발 및 운영 서버 환경 구성</li>
+<li><strong>성능 개선·장애 대응:</strong> WAS 로그·Java 코드·SQL 분석으로 응답 지연 원인 파악, 통계 사전 집계와 배치 처리로 조회 성능 개선 및 DB 경합 해소</li>
+<li><strong>인증 연동·웹 기능 개선:</strong> 고려대 3개 서비스의 Token·OAuth SSO API 연동, 쿠카이브(KUchive) 공개 메뉴·접근 권한 및 콘텐츠 제공 방식 개선</li>
+<li><strong>형상관리·배포 환경 개선:</strong> 60개 이상 대학 시스템의 사내 소스를 SVN에서 GitLab으로 이전하고 대학별 GitLab CI/CD 설정 및 rsync 배포 스크립트 수정</li>
+<li><strong>서버 운영·유지보수:</strong> 담당 대학별 Linux 서버 및 WAS 관리, 소스 배포, 로그 점검 및 SSL 인증서 교체</li>
+<li><strong>웹 보안 조치:</strong> 학교와 보안 업체의 점검 결과에 따라 Java·JSP 코드와 서버 설정 수정, X-Frame-Options 적용 및 CSRF 대응, 세션 쿠키 보안 속성 개선</li>
+<li><strong>보고서 개발:</strong> OZ Report 기반 평가·통계 보고서 약 40종 개발, OZ Report·CLIP Report의 PDF·HWP·Word 출력 기능 유지보수</li>
+</ul>
 </div>
 </article>
 </section>
 
 
+<section class="projects"><h3>Projects</h3>
+<h4>자사 솔루션 개발·고도화 및 운영</h4>
+<table class="history"><thead><tr><th>솔루션명 및 담당 규모</th><th>주요 수행 업무</th><th>수행 기간</th></tr></thead><tbody><tr><td>LAMP 임상실습 관리 시스템<small>8개 대학 담당</small></td><td>대학별 실습 규정에 맞춰 신청·자동배치 로직 고도화, 평가·출결·실습일지 기능 개선</td><td>2024.03 ~ 2026.08</td></tr><tr><td>PFO 학생역량관리 시스템<small>약 20개 대학 담당</small></td><td>대학별 비교과·역량진단·상담·설문 기능 개발 및 고도화, 통계 조회 성능 개선</td><td>2023.02 ~ 2026.08</td></tr><tr><td>WESS 현장실습 관리 시스템<small>3개 대학 담당</small></td><td>대학별 현장실습 운영 기준에 맞춰 신청·평가·이수 관리 기능 고도화</td><td>2023.02 ~ 2026.08</td></tr><tr class="ops"><td>공통 운영·유지보수<small>LAMP · PFO · WESS</small></td><td colspan="2"><b>운영·배포</b> Linux 서버 및 WAS 관리, 대학별 소스 배포, SSL 인증서 교체<br><b>보안 조치</b> 웹 취약점 조치(X-Frame-Options, CSRF 대응, 세션 쿠키 속성 개선)<br><b>장애 대응</b> WAS 로그·Java 코드·SQL 분석을 통한 오류 및 응답 지연 개선</td></tr></tbody></table>
+<h4>주요 구축 및 개선 프로젝트</h4>
+<table class="history"><thead><tr><th>프로젝트명</th><th>주요 수행 업무</th><th>수행 기간</th></tr></thead><tbody><tr><td>숙명여자대학교 비교과통합관리시스템</td><td>PFO 기반 신규 구축 및 학교 요구사항에 따른 기능 개발</td><td>2026.03 ~ 2026.08</td></tr><tr><td>고려대학교 통합로그인(SSO)</td><td>3개 서비스에 기존 Token 방식과 OAuth 병행 지원</td><td>2026.03 ~ 2026.04</td></tr><tr><td>고려대학교 쿠카이브</td><td>비로그인 공개 메뉴 및 콘텐츠 관리 기능 구축</td><td>2026.01 ~ 2026.02</td></tr><tr><td>대학 솔루션 형상관리 전환</td><td>60개 이상 대학 시스템의 SVN → GitLab 전환 및 배포 설정 단독 담당</td><td>2025.01 ~ 2025.03</td></tr><tr><td>한국공학교육인증원 평가 시스템</td><td>인증평가·산업계관점 대학평가 시스템 고도화 및 유지보수</td><td>2023.01 ~ 2026.08</td></tr><tr><td>한국공학교육인증원 산업계관점 대학평가 시스템</td><td rowspan="2" class="shared"><strong><span class="both">두 시스템 </span>신규 구축</strong><br>DB 설계 참여, 평가 기능·통계·보고서 개발, 운영 서버 구성 및 배포 스크립트 작성</td><td>2022.06 ~ 2023.01</td></tr>
+<tr><td>한국공학교육인증원 인증평가지원시스템(AMS)</td><td class="mob">신규 구축 · DB 설계 참여, 평가 기능·통계·보고서 개발, 운영 서버 구성 및 배포 스크립트 작성</td><td>2021.12 ~ 2022.12</td></tr></tbody></table></section>
 <section>
 <h3>
       Core Competencies
@@ -149,11 +159,11 @@
 <div class="left">
 <h4>공학교육인증 및 산업계관점 대학평가 시스템 신규 구축</h4>
 <p>한국공학교육인증원 · AMS(인증평가지원시스템) · 산업계관점 대학평가</p>
-<p>2021.12 ~ 2022.12 | 개발 인원 3명(본인 포함)</p>
+<p>구축 기간 2021.12 ~ 2023.01 | 개발 인원 3명(본인 포함)</p>
 </div>
 <div class="right">
 <p class="caption">평가 업무 전산화 및 데이터 설계부터 서비스 오픈까지 수행</p>
-<p class="project-tech"><strong>기술 스택</strong> Java · Spring MVC · MyBatis · Oracle · SQL · OZ Report · Linux · Apache Tomcat · Ant · Shell Script</p>
+<p class="project-tech"><strong>기술 스택</strong> Java · Spring MVC · MyBatis · Oracle · SQL · OZ Report · Linux · Apache Tomcat · SVN · Ant · Shell Script</p>
 <h5>배경</h5>
 <p>대학 공학교육 프로그램의 인증평가와 산업계 요구에 대한 대학 교육과정의 반영 수준을 평가하는 과정에서 엑셀·문서 기반으로 관리하던 평가 업무를 전산화할 필요가 있었습니다. 이에 평가자료 관리부터 평가 결과 집계·분석 및 보고서 생성까지 일련의 평가 업무를 지원하는 시스템을 신규 구축했습니다.</p>
 <h5>담당 역할 및 실행</h5>
@@ -166,7 +176,8 @@
 <li><strong>보고서 개발:</strong> OZ Report 기반 평가·통계·분석 보고서 전담 개발, 데이터 매핑·계산식·동적 양식 처리 및 PDF·HWP·Word 출력 구현</li>
 <li><strong>기술적 문제 해결:</strong> FORCS 기술지원 및 관련 문서를 활용하여 OZ Report 서버 바인딩 연동 문제 해결</li>
 <li><strong>운영 환경 구축:</strong> Linux 기반 서버에 Apache Tomcat, JDK 및 DB 설치·설정, SSL 인증서 적용을 통한 HTTPS 환경 구성</li>
-<li><strong>빌드 및 배포:</strong> Ant·Shell Script 기반 빌드·배포 스크립트 구성, 기획자 및 고객사 QA 요청사항 반영, 서비스 배포 및 오픈 이후 운영·유지보수 수행</li>
+<li><strong>빌드 및 배포:</strong> SVN 저장소에서 소스를 가져와 Ant로 빌드하고 운영 서버에 배포하는 Shell Script 작성</li>
+<li><strong>검수 및 운영:</strong> 기획자 및 고객사 QA 요청사항 반영, 서비스 배포 및 오픈 이후 운영·유지보수 수행</li>
 </ul>
 <h5>성과</h5>
 <ul>
@@ -205,36 +216,22 @@
 </div>
 </article>
 <article class="row project">
-<div class="left">
-<h4>대학별 임상실습 자동배치 및 업무 기능 고도화</h4>
-<p>LAMP 임상실습 관리 시스템 · 약 8개 대학 담당</p>
-</div>
-<div class="right">
-<p class="caption">대학별 실습 배정 규정을 반영한 업무 로직 개선 및 엑셀 기반 수동 배치 업무 자동화</p>
-<p class="project-tech"><strong>기술 스택</strong> Java · Spring MVC · MyBatis · MySQL · Apache Tomcat · Apache HTTP Server</p>
-<h5>배경</h5>
-<p>대학별 임상실습 운영 기준과 학생 배정 규정이 상이하여 공통 솔루션의 기존 자동배치 기능만으로는 고객사별 요구사항을 충족하기 어려웠습니다. 특히 자동배치 로직에 반영되지 않은 배정 규정은 학교 담당자가 엑셀을 활용해 수동으로 배치 데이터를 등록해야 했습니다. 이에 기존 업무 프로세스를 유지하면서 대학별 실습 운영 기준을 반영하고 반복적인 수작업을 줄이기 위해 자동배치 및 관련 업무 기능을 고도화했습니다.</p>
-<h5>담당 역할 및 실행</h5>
-<ul>
-<li><strong>요구사항 분석 및 협업:</strong> 사내 기획자를 통해 접수된 대학별 요구사항을 분석하고, 기술적 제약이나 학교 측의 협조가 필요한 경우 학교 전산 담당자와 직접 협의하여 구현 방안 검토</li>
-<li><strong>기존 업무 로직 분석:</strong> 실습 신청부터 자동·수동배치 및 배치 결과 처리까지의 Java 로직, SQL 및 연관 데이터의 처리 흐름 분석</li>
-<li><strong>자동배치 로직 고도화:</strong> 기존 배치 이력 테이블을 활용하여 학생별 과거 실습 부서 배치 이력을 확인하고, 특정 부서에 재배정되지 않도록 기존 자동배치 로직에 배정 제한 조건 추가</li>
-<li><strong>예외 상황 대응:</strong> 미배정 학생의 배정 조건 및 처리 결과를 분석하여 학교 담당자에게 원인을 안내하고, 연관 데이터의 처리 흐름을 고려한 수동 배정 지원</li>
-<li><strong>변경 영향 분석 및 검증:</strong> 신규 배정 조건과 기존 배정 규칙 간의 충돌 가능성을 검토하고, 운영 환경에서 발생할 수 있는 예외 상황을 개발 서버의 테스트 데이터로 재현하여 기존 및 신규 배정 조건 검증</li>
-<li><strong>운영 환경 반영:</strong> 배정 로직 변경에 따른 예상 영향 및 예외 상황을 학교 담당자에게 사전 안내하고, 개발 서버 테스트와 운영 DB 백업을 거쳐 개선 사항 반영</li>
-<li><strong>업무 기능 고도화 및 유지보수:</strong> 약 8개 대학의 LAMP 솔루션을 담당하며 수동배치 조건 변경, 실습 신청·평가·출결·실습일지 등 기존 업무 기능 개선 및 운영 오류 해결</li>
-</ul>
-<h5>성과</h5>
-<ul>
-<li>대학별 실습 운영 기준과 학생의 과거 배치 이력을 기존 자동배치 로직에 반영하여 학교별 배정 규정에 대응</li>
-<li>추가 배정 규정으로 인해 발생하던 엑셀 기반 수동 배치 데이터 등록 업무를 자동배치 프로세스에 포함하여 반복적인 수작업 해소</li>
-</ul>
-</div>
+<div class="left"><h4>SVN → Git 형상관리 전환 및 CI/CD 기반 배포 환경 개선</h4><p>PFO · LAMP 등 대학 솔루션</p><p>2025.01 ~ 2025.03</p><p>60개 이상 대학 시스템 전환 실무 단독 담당</p></div>
+<div class="right"><p class="caption">대학별 형상관리 정책에 따른 GitLab CI/CD 연계 및 rsync 기반 배포 환경 개선</p>
+<p class="project-tech"><strong>기술 스택</strong> Git · GitLab · GitLab CI/CD · GitLab Runner · SVN · Linux · Shell Script · rsync</p>
+<h5>배경</h5><p>사내 형상관리 시스템을 SVN에서 GitLab으로 전환하는 과정에서 일부 대학은 기존 SVN 저장소와 운영 서버의 배포 절차를 유지해야 했습니다. 이에 대학별 형상관리 정책과 운영 환경을 분석하고, 기존 배포 방식에 미치는 영향을 고려해 대학별 배포 환경을 구성했습니다.</p>
+<h5>담당 역할 및 실행</h5><ul>
+<li><strong>형상관리 전환:</strong> 60개 이상 대학 시스템의 기존 SVN 소스를 GitLab 저장소로 이전하고 대학별 형상관리 정책에 따라 배포 방식 구분</li>
+<li><strong>GitLab CI/CD 설정:</strong> 공통 <code>.gitlab-ci.yml</code>을 기반으로 대학별 저장소 및 배포 환경에 맞춰 CI/CD 설정 수정</li>
+<li><strong>SVN 연계 배포:</strong> 기존 SVN을 유지하는 대학은 GitLab Runner를 통해 GitLab의 변경 소스를 대학별 SVN 저장소에 반영하도록 구성</li>
+<li><strong>배포 스크립트 개선:</strong> Git으로 전환한 대학은 rsync를 활용해 Git 저장소의 소스를 운영 서버의 WebContent 경로에 동기화하도록 Shell Script 수정</li>
+<li><strong>배포 대상 관리:</strong> 대학별 운영 환경설정 파일과 임시 파일 등이 배포 과정에서 변경되지 않도록 동기화 제외 조건 적용</li></ul>
+<h5>성과</h5><ul><li>60개 이상 대학 시스템의 사내 형상관리 환경을 GitLab으로 통합</li><li>SVN 유지 대학의 운영 서버 및 기존 배포 스크립트 변경 없이 GitLab 기반 소스 관리 환경 적용</li></ul></div>
 </article>
 <article class="row project">
 <div class="left">
 <h4>PFO 공통 솔루션 기반 지도교수 상담 기능 개발</h4>
-<p>PFO 학생 역량 관리 시스템 · 약 30개 대학 담당</p>
+<p>PFO 학생 역량 관리 시스템 · 약 20개 대학 담당</p>
 </div>
 <div class="right">
 <p class="caption">기존 상담 구조를 활용한 신규 상담 유형 확장 및 재사용 가능한 공통 기능 구현</p>
@@ -288,30 +285,28 @@
 </article>
 <article class="row project">
 <div class="left">
-<h4>개방형 웹 서비스 전환 및 접근 권한 체계 확장</h4>
-<p>고려대학교 · <a href="https://kuchive.korea.ac.kr/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">쿠카이브(KUchive)</a></p>
-<p>약 2주(개발·테스트·고객사 검수 포함)</p>
+<h4>대학별 임상실습 자동배치 및 업무 기능 고도화</h4>
+<p>LAMP 임상실습 관리 시스템 · 8개 대학 담당</p>
 </div>
 <div class="right">
-<p class="caption">기존 신분별 권한 체계를 유지하면서 서비스 접근 범위 확대 및 영상 제공 구조 개선</p>
-<p class="project-tech"><strong>기술 스택</strong> Java · Spring MVC · MyBatis · Oracle · JavaScript · jQuery · HTML5 · CSS · YouTube 영상 연동 · Apache Tomcat · Apache HTTP Server</p>
+<p class="caption">대학별 실습 배정 규정을 반영한 업무 로직 개선 및 엑셀 기반 수동 배치 업무 자동화</p>
+<p class="project-tech"><strong>기술 스택</strong> Java · Spring MVC · MyBatis · MySQL · Apache Tomcat · Apache HTTP Server</p>
 <h5>배경</h5>
-<p>기존 쿠카이브(KUchive)는 로그인 이후 사용자 신분에 따라 메뉴와 콘텐츠를 제공하는 구조였습니다. 학교 측의 개방형 서비스 전환 요청에 따라 비로그인 사용자의 접근 범위를 확대하면서 기존 신분별 권한 체계를 유지해야 했습니다. 또한 기존 운영 과정에서 발생한 트래픽 부하 이력을 고려하여 개방형 메인 페이지의 영상 제공 방식을 함께 개선했습니다.</p>
+<p>대학별 임상실습 운영 기준과 학생 배정 규정이 상이하여 공통 솔루션의 기존 자동배치 기능만으로는 고객사별 요구사항을 충족하기 어려웠습니다. 특히 자동배치 로직에 반영되지 않은 배정 규정은 학교 담당자가 엑셀을 활용해 수동으로 배치 데이터를 등록해야 했습니다. 이에 기존 업무 프로세스를 유지하면서 대학별 실습 운영 기준을 반영하고 반복적인 수작업을 줄이기 위해 자동배치 및 관련 업무 기능을 고도화했습니다.</p>
 <h5>담당 역할 및 실행</h5>
 <ul>
-<li><strong>요구사항 분석 및 기능 설계:</strong> 학교 담당자와 공개 메뉴 및 콘텐츠 범위를 협의하고, 화면설계서와 기존 신분별 권한 관리 구조를 분석하여 구현 방안 설계</li>
-<li><strong>개방형 페이지 개발:</strong> 기존 로그인 중심의 서비스 진입 구조를 개방형 메인 페이지로 전환하고, 신규 화면 개발 및 기존 페이지의 비로그인 사용자 접근 조건 확장</li>
-<li><strong>접근 권한 체계 확장:</strong> 기존 메뉴 권한 설정을 활용하여 관리자가 공개 메뉴를 직접 설정하도록 개선하고, 로그인 세션의 인증 정보와 사용자 신분에 따른 메뉴 노출 및 페이지 접근 로직 구현. URL 직접 접근 시에도 권한을 검증하고 인증이 필요한 경우 로그인 페이지로 리다이렉트 처리</li>
-<li><strong>영상 제공 방식 개선:</strong> 과거 트래픽 부하 이력과 개방형 페이지의 동시 영상 재생에 따른 네트워크 부하 가능성을 고려하여 학교 측에 YouTube 기반 영상 제공 방안을 제안하고 적용</li>
-<li><strong>영상 관리 및 재생 기능 개발:</strong> 관리자가 YouTube 영상 URL을 등록·수정할 수 있는 관리 기능을 개발하고, DB에 저장된 URL과 영상 플레이어를 연계하여 메인 페이지 팝업존의 영상 자동재생 기능 구현</li>
-<li><strong>테스트 및 운영 반영:</strong> 비로그인·학생·교직원 등 사용자 신분별 메뉴 노출과 페이지 접근 권한을 검증하고, 기존 기능에 대한 변경 영향 검토 및 고객사 검수 후 운영 환경 반영</li>
+<li><strong>요구사항 분석 및 협업:</strong> 사내 기획자를 통해 접수된 대학별 요구사항을 분석하고, 기술적 제약이나 학교 측의 협조가 필요한 경우 학교 전산 담당자와 직접 협의하여 구현 방안 검토</li>
+<li><strong>기존 업무 로직 분석:</strong> 실습 신청부터 자동·수동배치 및 배치 결과 처리까지의 Java 로직, SQL 및 연관 데이터의 처리 흐름 분석</li>
+<li><strong>자동배치 로직 고도화:</strong> 기존 배치 이력 테이블을 활용하여 학생별 과거 실습 부서 배치 이력을 확인하고, 특정 부서에 재배정되지 않도록 기존 자동배치 로직에 배정 제한 조건 추가</li>
+<li><strong>예외 상황 대응:</strong> 미배정 학생의 배정 조건 및 처리 결과를 분석하여 학교 담당자에게 원인을 안내하고, 연관 데이터의 처리 흐름을 고려한 수동 배정 지원</li>
+<li><strong>변경 영향 분석 및 검증:</strong> 신규 배정 조건과 기존 배정 규칙 간의 충돌 가능성을 검토하고, 운영 환경에서 발생할 수 있는 예외 상황을 개발 서버의 테스트 데이터로 재현하여 기존 및 신규 배정 조건 검증</li>
+<li><strong>운영 환경 반영:</strong> 배정 로직 변경에 따른 예상 영향 및 예외 상황을 학교 담당자에게 사전 안내하고, 개발 서버 테스트와 운영 DB 백업을 거쳐 개선 사항 반영</li>
+<li><strong>업무 기능 고도화 및 유지보수:</strong> 8개 대학의 LAMP 솔루션을 담당하며 수동배치 조건 변경, 실습 신청·평가·출결·실습일지 등 기존 업무 기능 개선 및 운영 오류 해결</li>
 </ul>
 <h5>성과</h5>
 <ul>
-<li>기존 신분별 접근 권한을 유지하면서 비로그인 사용자에게 서비스를 개방하여 이용 범위 확대</li>
-<li>관리자 설정을 통해 공개 메뉴와 영상 콘텐츠를 변경할 수 있도록 구현하여 별도의 소스 수정 및 재배포 없이 운영 가능한 관리 환경 확보</li>
-<li>외부 영상 플랫폼을 활용하여 자체 서버의 직접적인 영상 전송 부담 방지</li>
-<li>요구사항 협의부터 개발·테스트·고객사 검수까지 직접 수행하고 약 2주 내 정식 서비스 오픈 완료</li>
+<li>대학별 실습 운영 기준과 학생의 과거 배치 이력을 기존 자동배치 로직에 반영하여 학교별 배정 규정에 대응</li>
+<li>추가 배정 규정으로 인해 발생하던 엑셀 기반 수동 배치 데이터 등록 업무를 자동배치 프로세스에 포함하여 반복적인 수작업 해소</li>
 </ul>
 </div>
 </article>
@@ -400,10 +395,10 @@
 <div class="right">
 <ul>
 <li>
-         Eclipse · Ant · Shell Script
+         Eclipse · Ant · Shell Script</li><li>GitLab CI/CD · GitLab Runner · rsync
         </li>
 <li>
-         Git · SVN
+         Git · SVN · GitLab
         </li>
 </ul>
 </div>
